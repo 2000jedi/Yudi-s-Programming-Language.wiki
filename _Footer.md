@@ -1,1 +1,1 @@
-[Change Log](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Change-Log) - [About](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki)
+[Home](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki) - [Change Log](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Change-Log) - [About](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki)
