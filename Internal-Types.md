@@ -15,10 +15,10 @@ The following lists the internal types that is pre-defined.
   - Fixed length on stack: T[len]
   - Variable length on heap: T[]  (under construction)
 - Pointer Types
-  - abstracted away by class types
+  - Abstracted away by class types
 - Class Types
   - All classes are stored in variables as references (pointers).
   - Keywords are currently unsupported.
-  - More info see the [class reference](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Classes)
+  - More info see the [Class Reference](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Classes)
 - Union Types
   - [Tagged Unions](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Tagged-Union)
