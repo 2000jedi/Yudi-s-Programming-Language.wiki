@@ -10,3 +10,4 @@
 ## Example
 
 - [factorial](https://github.com/2000jedi/Yudi-s-Programming-Language/blob/master/sample/factorial.yc)
+- [type conversion](https://github.com/2000jedi/Yudi-s-Programming-Language/blob/master/sample/cast.yc)
