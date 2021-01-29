@@ -1,4 +1,4 @@
-YCPL differentiates variable assignments by `move`, `copy`, and `deepcopy`.
+YCPL differentiates variable assignments by `move` and `copy`.
 
 ## Move
 
@@ -31,5 +31,3 @@ and the operator must be substituted by a move.
 
     b.print(); // output : 1 2
     a.print(); // output : 1 2
-
-## Deepcopy
