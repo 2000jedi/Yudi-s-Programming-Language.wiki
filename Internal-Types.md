@@ -10,7 +10,7 @@ The following lists the internal types that is pre-defined.
   - fp32
   - fp64
 - String Types
-  - string
+  - str
 - Array Types
   - Fixed length on stack: T[len]
   - Variable length on heap: T[]  (under construction)
@@ -18,7 +18,8 @@ The following lists the internal types that is pre-defined.
   - Abstracted away by class types
 - Class Types
   - All classes are stored in variables as references (pointers).
-  - Keywords are currently unsupported.
+  - No inheritence relation.
+  - All members are public.
   - More info see the [Class Reference](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Classes)
 - Union Types
   - [Tagged Unions](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Tagged-Union)
