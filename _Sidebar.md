@@ -11,8 +11,8 @@
 
 ## Library
 
-- [Types](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/lib-types)
-- [File IO](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/lib-file)
+- [Types](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/Types)
+- [File IO](https://github.com/2000jedi/Yudi-s-Programming-Language/wiki/File-IO)
 
 ## Example
 
