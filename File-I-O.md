@@ -1,5 +1,3 @@
-# File I/O
-
 ## Read
 Read a file from disk to an `str` object.
 
